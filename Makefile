@@ -298,9 +298,9 @@ $(DDIR)/addedcode.csv: $(SDIR)/addedcode.pl
 $(DDIR)/added-per-line.csv: $(DDIR)/addedcode.csv $(DDIR)/lines-over-time.csv $(SDIR)/plotdivision.pl
 	perl $(SDIR)/plotdivision.pl $(DDIR)/addedcode.csv $(DDIR)/lines-over-time.csv 0:1 0:1 >$@
 
-$(GDIR)/h1-per-year.svg: $(INCLUDE) $(DDIR)/h1-reports.csv
+$(GDIR)/vuln-reports-per-year.svg: $(INCLUDE) $(DDIR)/vuln-reports.csv
 	$(GNUPLOT)
-$(DDIR)/h1-reports.csv:
+$(DDIR)/vuln-reports.csv:
 	cp $(SDIR)/h1-reports.md $@
 
 $(GDIR)/install-history.svg: $(INCLUDE) $(DDIR)/install-history.csv $(SDIR)/install-history.plot
