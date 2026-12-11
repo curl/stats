@@ -83,7 +83,7 @@ GRFCSV = \
  $(GDIR)/gh-monthly-issues.svg \
  $(GDIR)/gh-open.svg \
  $(GDIR)/graphs.svg \
- $(GDIR)/h1-per-year.svg \
+ $(GDIR)/vuln-reports-per-year.svg \
  $(GDIR)/heatmap-releasedays.svg \
  $(GDIR)/heatmap-weekhour.svg \
  $(GDIR)/high-vuln-reports.svg \
@@ -301,7 +301,7 @@ $(DDIR)/added-per-line.csv: $(DDIR)/addedcode.csv $(DDIR)/lines-over-time.csv $(
 $(GDIR)/vuln-reports-per-year.svg: $(INCLUDE) $(DDIR)/vuln-reports.csv
 	$(GNUPLOT)
 $(DDIR)/vuln-reports.csv:
-	cp $(SDIR)/h1-reports.md $@
+	cp $(SDIR)/vuln-reports.md $@
 
 $(GDIR)/install-history.svg: $(INCLUDE) $(DDIR)/install-history.csv $(SDIR)/install-history.plot
 	$(GNUPLOT)
